@@ -8,7 +8,6 @@
 </div>
 
 <br>
-<br>
 
 ## AI Agent Tooling
 
