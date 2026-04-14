@@ -7,8 +7,6 @@
 
 </div>
 
-<br>
-
 ## AI Agent Tooling
 
 > I'm building an open-source ecosystem for orchestrating AI coding agents across providers.
